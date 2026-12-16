@@ -22,7 +22,7 @@ group :development, :test do
 end
 group :development do
   gem 'web-console', '>= 3.3.0'
-  gem 'listen', '>= 3.0.5', '< 3.2'
+  gem 'listen', '>= 3.0.5', '< 3.10'
   gem 'spring'
   gem 'spring-watcher-listen', '~> 2.0.0'
 end
